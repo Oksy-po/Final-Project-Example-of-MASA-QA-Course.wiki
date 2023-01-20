@@ -10,4 +10,8 @@
 * Functional testing
 * Compatibility testing
 * GUI testing
+## Test Case Examples:
+## Test Checklist Example:
+## Test Cases for the automation:
+## Defects Examples:
 
