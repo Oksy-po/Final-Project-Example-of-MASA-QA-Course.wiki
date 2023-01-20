@@ -1,4 +1,4 @@
-Software under testing (SUT) # 
+Software under testing (SUT) ###  
 The list of priority functions and components that are involved in the work:## 
 a) Actions with Overview section
 b) Actions with Accounts section
@@ -10,3 +10,4 @@ f) GUI
 a) Functional testing
 b) Compatibility testing
 C)GUI testing
+
