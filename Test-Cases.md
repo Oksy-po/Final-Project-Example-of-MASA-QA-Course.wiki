@@ -1,7 +1,7 @@
 ## https://idemo.bspb.ru/welcome
-log:demo
-password:demo
-sms-code:0000
+!log:demo
+!password:demo
+!sms-code:0000
 ![List](https://user-images.githubusercontent.com/120282970/213923751-138d65f7-2998-48a7-a3f7-6c5e02d9e1c8.png)
 ## Executed test-plan
 ![Test-plan](https://user-images.githubusercontent.com/120282970/213924083-9e6b86f6-a9a3-4fd3-8fe8-d62cfb75dae5.png)
