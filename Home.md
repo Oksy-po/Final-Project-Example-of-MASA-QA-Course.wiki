@@ -11,7 +11,6 @@
 * Compatibility testing
 * GUI testing
 ## Test Case Examples:[Test Cases](https://github.com/Oksy-po/Final-Project-Example-of-MASA-QA-Course/wiki/Test-Cases)
-## Test Checklist Example:
-## Test Cases for the automation:
-## Defects Examples:
+## Test Checklist Example:[Checklist](https://github.com/Oksy-po/Final-Project-Example-of-MASA-QA-Course/wiki/Checklist)
+## Defects Examples:[Bugs in Jira](https://github.com/Oksy-po/Final-Project-Example-of-MASA-QA-Course/wiki/Bugs-in-Jira)
 
