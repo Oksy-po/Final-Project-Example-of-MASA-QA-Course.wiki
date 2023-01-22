@@ -10,7 +10,7 @@
 * Functional testing
 * Compatibility testing
 * GUI testing
-## Test Case Examples:
+## Test Case Examples:[Test Cases](https://github.com/Oksy-po/Final-Project-Example-of-MASA-QA-Course/wiki/Test-Cases)
 ## Test Checklist Example:
 ## Test Cases for the automation:
 ## Defects Examples:
