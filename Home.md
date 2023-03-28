@@ -4,7 +4,7 @@
 * Actions with Accounts section
 * Actions with Payments section
 * Span name-holder functionality (inviting friends, choosing the customer for representation)
-* Span preference controls functionality (Messages functionality, Settings functionality, Actions with personal offers, Contact function, Programs bal-ance functionality) 
+* Span preference controls functionality (Messages functionality, Settings functionality, Actions with personal offers, Contact function, Programs balance functionality) 
 * GUI
 ### Determining the required types of testing:
 * Functional testing
